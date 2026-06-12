@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Telegram AI curation ingestion every 5 hours
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=5h
+Persistent=true
+Unit=telegram-ai-ingest.service
+
+[Install]
+WantedBy=timers.target

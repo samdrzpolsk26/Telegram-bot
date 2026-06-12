@@ -1,0 +1,25 @@
+[Unit]
+Description=Telegram AI curation bot
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=telegrambot
+Group=telegrambot
+WorkingDirectory=/opt/telegram-ai-bot
+EnvironmentFile=/etc/telegram-ai-bot/bot.env
+ExecStart=/opt/telegram-ai-bot/.venv/bin/python scripts/bot_listener.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/telegram-ai-bot
+CapabilityBoundingSet=
+LockPersonality=true
+MemoryDenyWriteExecute=true
+
+[Install]
+WantedBy=multi-user.target

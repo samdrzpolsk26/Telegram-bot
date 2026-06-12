@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AI Test Feed</title>
+    <link>https://example.com</link>
+    <description>Feed used by tests</description>
+    <item>
+      <title>OpenAI presenta una nueva herramienta para programadores</title>
+      <link>https://example.com/openai-tool</link>
+      <description><![CDATA[<p>La herramienta ayuda a escribir, revisar y documentar codigo.</p>]]></description>
+      <pubDate>Fri, 12 Jun 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Modelo de audio mejora transcripcion en tiempo real</title>
+      <link>https://example.com/audio-model</link>
+      <description>Nuevo sistema para resumir llamadas y reuniones.</description>
+      <pubDate>Fri, 12 Jun 2026 10:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
